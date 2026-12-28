@@ -1,0 +1,36 @@
+start: '20170103'
+end: '20261223'
+history: '20091201'
+first_signal: '20101231'
+last_signal: '20261130'
+pools: [ALL_EX_MICRO, TOP800]
+size_cut: 0.30
+amount_cut: 0.20
+top: 800
+features:
+  me: feat_fval_29
+  btm: feat_fval_18
+  mom: mom_12m_1m
+  rev_1m: mom_1m
+  turn_20: feat_tima_76
+  vol_3m: vol_3m
+  amihud: feat_dtpv_45
+  roe: feat_fopr_24
+  roe_imp: feat_fimp_04
+  rev_yoy: feat_fyoy_17
+float_cap: feat_fval_31
+market: [post_close, Close, amount, rq_is_suspended]
+indices: [000300.XSHG, 000906.XSHG, 000985.XSHG]
+gamma: 5
+sensitivity: [2, 10]
+lambda: [0.00001, 0.0001, 0.0005, 0.002, 0.01, 0.05]
+lambda_capped: [0.0001, 0.0005, 0.002, 0.01, 0.05]
+ridge_logspace: [-2, 6, 13]
+multipliers: [1, 3, 5, 10]
+buy: 0.0001
+sell: 0.0006
+cap: 0.02
+demo_cap: 0.05
+money: 100000000
+validation: 24
+seeds: [17, 43]
